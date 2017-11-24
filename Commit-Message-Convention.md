@@ -1,4 +1,4 @@
-### Commit Message
+## Commit Message
 ***
 A commit message consists of a **header**, a **body** and a **footer**, separated by a blank line.
 
@@ -16,7 +16,7 @@ These rules are adopted from [the AngularJS commit convention](https://docs.goog
 ***
 The message header is a single line that contains succinct description of the change containing a **type**, an optional **scope** and a **subject**.
 
-#####`<type>`
+`<type>`
 This describes the kind of change that this commit is providing.
 * feat (feature)
 * fix (bug fix)
@@ -26,10 +26,10 @@ This describes the kind of change that this commit is providing.
 * test (when adding missing tests)
 * chore (maintain)
 
-#####`<scope>`
+- `<scope>`
 Scope can be anything specifying place of the commit change. For example **events**, **kafka**, **userModel**, **authorization**, **authentication**, **loginPage**, etc...
 
-#####`<subject>`
+- `<subject>`
 This is a very short description of the change.
 * use imperative, present tense: “change” not “changed” nor “changes”
 * don't capitalize first letter

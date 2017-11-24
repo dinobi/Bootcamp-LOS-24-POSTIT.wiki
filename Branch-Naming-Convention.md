@@ -1,6 +1,6 @@
-Branch Naming
+# Branch Naming
 
-Branches created should be named using the following format:
+## Branches created should be named using the following format:
 
 {story type}-{story summary}-{pivotal tracker id}
 story type - Indicates the context of the branch and should be one of:
